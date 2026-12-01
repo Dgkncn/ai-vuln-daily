@@ -1,8 +1,8 @@
 ![TWITTER / X](https://img.shields.io/badge/TWITTER_%2F_X-%40ZIXUNCLUB-black)
 
-🐦 有任何问题联系推特：https://x.com/zixunclub (@zixunclub)
-
-🛒 AI 店铺：[51xueai.org](https://51xueai.org) — AI 订阅代充服务（ChatGPT / Claude / Gemini 等主流 AI 会员充值）
+> 🐦 有任何问题联系推特：https://x.com/zixunclub (@zixunclub)
+> ✦ 作者 / 归属：`nnnnbbbplus` ([@Dgkncn](https://github.com/Dgkncn))
+> 🛒 AI 店铺：[51xueai.org](https://51xueai.org) — AI 订阅代充服务（ChatGPT / Claude / Gemini 等主流 AI 会员充值）
 
 ---
 
@@ -19,3 +19,16 @@
 | 窗口（北京时间） | 文件 | 条数 |
 |---|---|---|
 | 2026-11-30 12:00 – 2026-12-01 12:00 | [2026-11-30_to_2026-12-01.md](2026-11-30_to_2026-12-01.md) | 254（热点 20） |
+
+---
+
+## 🔗 联系方式与问题反馈 (Contact & Links)
+
+- 🐦 有问题联系推特 / X：https://x.com/zixunclub (@zixunclub)
+- 🧡 友情链接：LinuxDo 开源社区 (https://linux.do/)
+- 🛒 AI 店铺：[51xueai.org](https://51xueai.org) — AI 订阅代充服务（ChatGPT / Claude / Gemini 等主流 AI 会员充值）
+- ⭐ 如果本项目对你有帮助，欢迎点个 Star 支持！
+
+📣 有任何问题联系推特：https://x.com/zixunclub
+
+![X (TWITTER)](https://img.shields.io/badge/X_%28TWITTER%29-%40ZIXUNCLUB-black)
