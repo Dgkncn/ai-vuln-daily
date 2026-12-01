@@ -1,3 +1,11 @@
+![TWITTER / X](https://img.shields.io/badge/TWITTER_%2F_X-%40ZIXUNCLUB-black)
+
+🐦 有任何问题联系推特：https://x.com/zixunclub (@zixunclub)
+
+🛒 AI 店铺：[51xueai.org](https://51xueai.org) — AI 订阅代充服务（ChatGPT / Claude / Gemini 等主流 AI 会员充值）
+
+---
+
 # AI 漏洞情报每日汇总
 
 每天汇总 X、LinuxDO、Threads/Facebook、GitHub 等平台新出现的 AI 订阅/计费漏洞、教程与产品动态帖子，去重后按主题整理：每条带原链接、一句简介与热度（浏览/回复数）。
@@ -10,4 +18,4 @@
 
 | 窗口（北京时间） | 文件 | 条数 |
 |---|---|---|
-| 2026-11-30 12:00 – 2026-12-01 12:00 | [2026-11-30_to_2026-12-01.md](2026-11-30_to_2026-12-01.md) | 277（热点 20） |
+| 2026-11-30 12:00 – 2026-12-01 12:00 | [2026-11-30_to_2026-12-01.md](2026-11-30_to_2026-12-01.md) | 254（热点 20） |
