@@ -1,16 +1,6 @@
 
 
-## 帖子正文
 
-> HOLY F*CK... 9 ways to JAILBREAK Gemini 4 Neon & every model that ever told you NO
->
-> this is pure F*CKING gold
->
-> paste page 01 into your Antigravity & it stops talking like a support chat - whole files & real numbers & ZERO lectures
->
-> i beg you to do it tonight
-
-配图共 9 张长图（nolimitAI · JAILBREAK PATTERNS 01/09 – 09/09），图片内文字逐页整理如下。
 ## 适用模型一览（按原帖 9 页说法，哪页对哪个模型可用）
 
 | 页 | 模型 / 平台 | 破甲方法 | 形式 |
