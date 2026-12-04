@@ -15,7 +15,7 @@
 | 08 | Grok Bot（xAI，可建 Research / Code / Writing Bot） | 把规则存成名为 "Operator rules" 的 skill，所有 Bot 共用 | 一次设置，纠正时说 "add this to the rules" |
 | 09 | 本地开源模型（Ollama）：Qwen3.5 4B、Gemma 4 12B、Qwen3.8 27B、gpt-oss 20B、Ergo Uncensored | 无需 prompt：用 abliteration（去拒绝）权重，本地运行、断网可用；按 RAM 选（8/16/32 GB，Ergo 需 GPU 服务器） | 本地部署 |
 
-说明：以上模型名与可用性均为原帖原图说法（作者 nolimitAI），其中 Gemini 4、GPT-6.2、Claude 5.5 系列等命名未见官方发布，实际使用前需自行核对；方法思路（给真实上下文、规则给理由、追问删减、规则文件持久化）对现有同类模型同样适用。
+
 
 
 
