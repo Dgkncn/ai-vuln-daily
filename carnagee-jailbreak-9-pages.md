@@ -1,9 +1,4 @@
-# X 帖全文整理：@0xCarnagee — 9 ways to JAILBREAK Gemini 4 Neon
 
-- 作者：@0xCarnagee
-- 发布时间：2026-12-03 02:39（北京时间）
-- 原帖：https://x.com/0xCarnagee/status/2128197353576247662
-- 点赞：49
 
 ## 帖子正文
 
